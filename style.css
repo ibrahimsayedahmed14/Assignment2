@@ -294,8 +294,8 @@
     float: left;
     text-align: left;
     padding: 30px;
-    border-radius: 16px
-}
+    border-radius: 16px;
+    
 .cardd img{
     width: 64px;
     height: 64px;
@@ -331,14 +331,11 @@
     border: 1px solid #e0e0e0;
     margin-top: 50px;
 }
-    
-    
-    
+      
 .stat {
     width: 20%;
-    margin: 0 20px;
-    float: left;
-    padding:40px;
+    margin: 0 25px;
+    float: left; 
     padding-right: 0px;
     padding-bottom: 0px;
 }
